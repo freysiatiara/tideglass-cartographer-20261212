@@ -1,4 +1,6 @@
-# Tideglass Cartographer — a maze you chart as you walk
+# tideglass-cartographer-20261212
+
+## Tideglass Cartographer — a maze you chart as you walk
 
 [![make.fun bounty](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
 [![rank](https://make.fun/badge/best-maze-game-20261212-1200/freysiatiara/tideglass-cartographer-20261212/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
